@@ -21,4 +21,4 @@ thiserror = "2.0.17"
 tokio = { version = "1.20.4", features = ["macros", "process"] }
 tokio-util = "0.7.17"
 uuid = { version = "1.19.0", features = ["v4"] }
-walkdir = "2.5.0"
+walkdir = "3.0.0"
